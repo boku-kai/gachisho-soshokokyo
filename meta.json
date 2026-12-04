@@ -1,0 +1,79 @@
+{
+ "id": "w064",
+ "repo": "gachisho-soshokokyo",
+ "repository": "https://github.com/boku-kai/gachisho-soshokokyo",
+ "title": "賀知章 草書孝経",
+ "writer": "賀知章",
+ "script": "草書",
+ "era": "唐",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E8%B3%80%E7%9F%A5%E7%AB%A0_%E8%8D%89%E6%9B%B8%E5%AD%9D%E7%B6%93.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/d/d3/%E8%B3%80%E7%9F%A5%E7%AB%A0_%E8%8D%89%E6%9B%B8%E5%AD%9D%E7%B6%93.jpg",
+   "width": 6863,
+   "height": 500,
+   "license": "Public domain",
+   "artist": "賀知章",
+   "credit": "http://www.yamoke.com/a/202211/21412.html#",
+   "description": "​現藏於日本皇室三之丸尚藏館",
+   "date": "建隆二年（961）冬十月"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E8%8D%89%E4%B9%A6%E5%AD%9D%E7%BB%8F.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/1/16/%E8%8D%89%E4%B9%A6%E5%AD%9D%E7%BB%8F.jpg",
+   "width": 1863,
+   "height": 1228,
+   "license": "Public domain",
+   "artist": "He Zhizhang",
+   "credit": "http://www.9610.com/suitang/hzz/",
+   "description": "calligraphy work by He Zhizhang,Chinese famous poet of Tang Dynasty",
+   "date": "2006-05-03"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w064",
+   "title": "賀知章 草書孝経 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:%E8%8D%89%E4%B9%A6%E5%AD%9D%E7%BB%8F.jpg",
+   "credit": "Wikimedia Commons 「草书孝经.jpg」 He Zhizhang / Public domain",
+   "frames": [
+    {
+     "file": "books/cm-w064/images/001.jpg",
+     "thumb": "books/cm-w064/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 1863,
+     "height": 1228,
+     "rect": [
+      927,
+      0,
+      936,
+      1228
+     ]
+    },
+    {
+     "file": "books/cm-w064/images/001.jpg",
+     "thumb": "books/cm-w064/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 1863,
+     "height": 1228,
+     "rect": [
+      0,
+      0,
+      927,
+      1228
+     ]
+    }
+   ]
+  }
+ ]
+}
